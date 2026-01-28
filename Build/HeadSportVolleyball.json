@@ -1,0 +1,13 @@
+{
+"companyName": "JavadRastad",
+"productName": "Head Sport valleyball",
+"dataUrl": "HeadSportVolleyball.data.unityweb",
+"wasmCodeUrl": "HeadSportVolleyball.wasm.code.unityweb",
+"wasmFrameworkUrl": "HeadSportVolleyball.wasm.framework.unityweb",
+"TOTAL_MEMORY": 268435456,
+"graphicsAPI": ["WebGL 2.0", "WebGL 1.0"],
+"webglContextAttributes": {"preserveDrawingBuffer": false},
+"backgroundUrl": "HeadSportVolleyball.jpg",
+"splashScreenStyle": "Dark",
+"backgroundColor": "#FFFFFF"
+}
